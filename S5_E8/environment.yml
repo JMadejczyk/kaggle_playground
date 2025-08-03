@@ -1,0 +1,11 @@
+name: ml-env            # ← change the env name if you like
+channels:
+  - conda-forge         # conda-forge has the freshest builds of xgboost & optuna
+dependencies:
+  - python=3.11         # pin the interpreter so everyone on your team is consistent
+  - numpy               # latest compatible versions will be resolved automatically
+  - pandas
+  - scikit-learn
+  - xgboost
+  - optuna
+  - joblib
